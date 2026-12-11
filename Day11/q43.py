@@ -1,0 +1,1 @@
+print(list(filter(lambda i: True if i % 2 == 0 else False,[i for i in range(1,21)])))

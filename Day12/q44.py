@@ -1,0 +1,1 @@
+print(list(map(lambda i: i*i,range(1,21))))
